@@ -1,6 +1,6 @@
 ---
 
-### Footer
+
 
 **ZYLO-RiG0R** is an open research project focused on correctness-first reasoning in mathematics and physics.
 
